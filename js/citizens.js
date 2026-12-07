@@ -19,7 +19,7 @@ async function join(nick,country){nick=(ME?ME.nick:nick).trim().replace(/^@/,'')
  try{const s=await sess(),h={...hdr(s.t),Prefer:'return=minimal'};
   const r=ME?await fetch(C.url+'/rest/v1/citizens?user_id=eq.'+s.uid,{method:'PATCH',headers:h,body:JSON.stringify({country})}):await fetch(C.url+'/rest/v1/citizens',{method:'POST',headers:h,body:JSON.stringify({user_id:s.uid,nick,country})});
   if(!r.ok){const e=await r.text();return/duplicate|unique/.test(e)?'Этот ник уже занят.':/wait/.test(e)?'Сменить гражданство можно раз в час.':'Не удалось сохранить. Попробуйте позже.'}}
- catch{return'Нет связи с базой.'}
+ catch{return'Нет входа в базу: проверьте ключи в config.js и включённый Anonymous sign-ins.'}
  await loadCit();if(location.hash=='#/population')route();return''}
 const li=c=>`<li><span>${esc(c.nick)}</span><i>${fd(c.joined_at)}</i></li>`;
 function citBlock(o){const l=CIT.filter(c=>c.country==o.id);
