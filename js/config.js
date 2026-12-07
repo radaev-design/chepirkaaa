@@ -1,3 +1,1 @@
-// Вставьте данные проекта Supabase (Project Settings → API). Только URL и публичный anon key!
-// НИКОГДА не вставляйте service_role key.
-window.CFG={url:'',key:''};
+window.CFG={url:'https://owcpoaevokldbylzsswf.supabase.co',key:'sb_secret_v1NF7YapeXPmR_Lr_cOKkw_jGg0H1Qc'}; 
