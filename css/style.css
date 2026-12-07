@@ -54,3 +54,12 @@ footer a{margin:0 .4rem}#frog{cursor:pointer;font-size:1.6rem}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 @media(max-width:700px){#bg{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}body{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.ar,.fl,.cf{animation:none}}
+.reg,.rank{list-style:none;padding:0;margin:.6rem 0;max-height:230px;overflow:auto;background:repeating-linear-gradient(#f6ebc8 0 31px,#c9a45a 31px 32px);border:2px solid var(--br)}
+.reg li,.rank li{display:flex;justify-content:space-between;gap:1rem;padding:0 .7rem;line-height:32px;font-family:'Ruslan Display',serif;word-break:break-all}
+.reg i{font:italic .85rem 'PT Serif',serif;white-space:nowrap}
+.rank{max-height:none}.rank li{position:relative}.rank .bar{position:absolute;left:0;bottom:0;height:5px;background:var(--moss)}
+.err{color:var(--red);font-size:.9rem;margin:.4rem 0}.tot{font-size:2.2rem;margin:0}
+dialog label{display:block;margin:.8rem 0}dialog .btn{margin-top:.5rem}
+.cert{text-align:center;border:4px double var(--br);padding:1rem;background:#f6ebc8}
+.cert h3{font-size:1.6rem;margin:.2rem 0;color:var(--red);word-break:break-all}
+.seal{width:70px;height:70px;line-height:70px;margin:0 auto;border-radius:50%;background:radial-gradient(#c0281c,#7a1710);font-size:2.2rem;box-shadow:0 2px 6px #0006}
